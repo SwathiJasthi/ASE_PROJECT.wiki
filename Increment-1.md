@@ -15,7 +15,7 @@ In this project we are creating an application in which the user can lend an ite
 6. Upon successful login, user is redirected to the Home Page.
 
 
-The link for report of increment-1 is 
+**The link for report of increment-1 is **
 
 https://github.com/SwathiJasthi/ASE_PROJECT/blob/master/Increment1/Documentation/ASE_Project_Increment1.pdf
 
