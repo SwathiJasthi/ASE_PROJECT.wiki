@@ -11,7 +11,9 @@
 Enhanced Login page and Register page.
 Designed Home page.
 Included bar code scanning feature and designed the corresponding page.
-
-
+Saving the details to database.
+Sending reminders.
 
 The link for report of increment-2 is
+
+https://github.com/SwathiJasthi/ASE_PROJECT/blob/master/Increment2/Documentation/ASE_Project_Increment2.pdf
